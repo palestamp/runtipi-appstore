@@ -31,6 +31,12 @@
       "label": "Reading budget start date (YYYY-MM-DD, empty to turn off)",
       "required": false,
       "type": "text"
+    },
+    {
+      "env_variable": "GOOGLE_CALENDAR_ID",
+      "label": "Planner: Google account whose invitations are imported (empty to turn off; upload the service account key with `fab upload-secrets`)",
+      "required": false,
+      "type": "text"
     }
   ],
   "dynamic_config": true

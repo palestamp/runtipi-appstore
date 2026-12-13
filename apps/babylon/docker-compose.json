@@ -17,6 +17,8 @@
             "environment": {
                 "OPENAI_API_KEY": "${OPENAI_API_KEY}",
                 "READING_BUDGET_START": "${READING_BUDGET_START}",
+                "GOOGLE_CALENDAR_ID": "${GOOGLE_CALENDAR_ID}",
+                "GOOGLE_SERVICE_ACCOUNT_FILE": "/var/opt/babylon/google-service-account.json",
                 "DJANGO_SECRET_KEY": "${BABYLON_SECRET_KEY}",
                 "DJANGO_ALLOWED_HOSTS": "*",
                 "DJANGO_CSRF_TRUSTED_ORIGINS": "${APP_PROTOCOL:-http}://${APP_DOMAIN}",
