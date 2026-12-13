@@ -19,6 +19,7 @@
                 "READING_BUDGET_START": "${READING_BUDGET_START}",
                 "GOOGLE_CALENDAR_ID": "${GOOGLE_CALENDAR_ID}",
                 "GOOGLE_SERVICE_ACCOUNT_FILE": "/var/opt/babylon/google-service-account.json",
+                "GITHUB_FEEDBACK_TOKEN": "${GITHUB_FEEDBACK_TOKEN}",
                 "DJANGO_SECRET_KEY": "${BABYLON_SECRET_KEY}",
                 "DJANGO_ALLOWED_HOSTS": "*",
                 "DJANGO_CSRF_TRUSTED_ORIGINS": "${APP_PROTOCOL:-http}://${APP_DOMAIN}",
