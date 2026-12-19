@@ -6,7 +6,7 @@
   "port": 8921,
   "id": "babylon",
   "tipi_version": 1,
-  "version": "0.8.0",
+  "version": "0.9.0",
   "categories": [
     "utilities"
   ],
