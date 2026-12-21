@@ -20,6 +20,7 @@
                 "GOOGLE_CALENDAR_ID": "${GOOGLE_CALENDAR_ID}",
                 "GOOGLE_SERVICE_ACCOUNT_FILE": "/var/opt/babylon/google-service-account.json",
                 "GITHUB_FEEDBACK_TOKEN": "${GITHUB_FEEDBACK_TOKEN}",
+                "GOOGLE_TRANSLATE_API_KEY": "${GOOGLE_TRANSLATE_API_KEY}",
                 "DJANGO_SECRET_KEY": "${BABYLON_SECRET_KEY}",
                 "DJANGO_ALLOWED_HOSTS": "*",
                 "DJANGO_CSRF_TRUSTED_ORIGINS": "${APP_PROTOCOL:-http}://${APP_DOMAIN}",
