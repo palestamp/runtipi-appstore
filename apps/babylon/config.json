@@ -43,6 +43,12 @@
       "label": "Feedback box: GitHub token with Issues read/write on palestamp/babylon (empty to turn off)",
       "required": false,
       "type": "password"
+    },
+    {
+      "env_variable": "GOOGLE_TRANSLATE_API_KEY",
+      "label": "Dictionary: Google Cloud Translation API key, for words without a meaning (empty to turn off)",
+      "required": false,
+      "type": "password"
     }
   ],
   "dynamic_config": true
