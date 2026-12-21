@@ -46,7 +46,7 @@
     },
     {
       "env_variable": "GOOGLE_TRANSLATE_API_KEY",
-      "label": "Dictionary: Google Cloud Translation API key, for words without a meaning (empty to turn off)",
+      "label": "Dutch dictionary: Google Cloud Translation API key, for words without a meaning (empty to turn off)",
       "required": false,
       "type": "password"
     }
