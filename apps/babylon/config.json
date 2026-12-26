@@ -39,6 +39,12 @@
       "type": "text"
     },
     {
+      "env_variable": "GOOGLE_WORK_CALENDAR_ID",
+      "label": "Planner: work calendar whose busy time is planned around, usually a work email (empty to turn off; share it as free/busy only with the same service account)",
+      "required": false,
+      "type": "text"
+    },
+    {
       "env_variable": "GITHUB_FEEDBACK_TOKEN",
       "label": "Feedback box: GitHub token with Issues read/write on palestamp/babylon (empty to turn off)",
       "required": false,
