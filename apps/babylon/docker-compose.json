@@ -2,7 +2,7 @@
     "services": [
         {
             "name": "babylon",
-            "image": "palestamp/babylon:0.55.0",
+            "image": "palestamp/babylon:0.56.0",
             "internalPort": 8000,
             "volumes": [
                 {
